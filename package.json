@@ -1,0 +1,14 @@
+{
+  "name": "xhh-desk",
+  "productName": "XHH Desk",
+  "version": "0.1.0",
+  "description": "Feishu-like shell for Xiaoheihe web",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "pack": "node build.js"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0"
+  }
+}
